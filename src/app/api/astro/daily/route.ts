@@ -45,8 +45,9 @@ export async function POST(req: NextRequest) {
 
     const client = new Anthropic({ apiKey });
     const message = await client.messages.create({
-      model: 'claude-sonnet-4-5-20250929',
-      max_tokens: 512,
+      model: 'claude-sonnet-5-6',
+      max_tokens: 4096,
+      output_config: { effort: 'low' },
       system: prompt,
       messages: [{ role: 'user', content: 'Please provide my daily transit reading.' }],
     });

@@ -16,7 +16,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import fs from "fs";
 import path from "path";
-import { callWithRetry, extractJson, requireEnv, log } from "./lib/utils";
+import { callWithRetry, extractJson, requireEnv, log, getResponseText } from "./lib/utils";
 import { MAX_FORTUNES } from "./lib/types";
 import type { FortunesFile } from "./lib/types";
 
@@ -175,8 +175,9 @@ async function generateWeatherFortunes(): Promise<void> {
   log.step("Generating weather-themed fortunes");
   const result = await callWithRetry(async () => {
     const response = await client.messages.create({
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 2000,
+      model: "claude-sonnet-5-6",
+      max_tokens: 8000,
+      output_config: { effort: "low" },
       messages: [
         {
           role: "user",
@@ -200,7 +201,7 @@ Return ONLY a JSON array of 15 strings, no other text.`,
       ],
     });
 
-    const text = response.content[0].type === "text" ? response.content[0].text : "";
+    const text = getResponseText(response);
     const parsed = extractJson(text, "array");
     if (!Array.isArray(parsed)) throw new Error("Response is not an array");
     return parsed.filter((item): item is string => typeof item === "string");

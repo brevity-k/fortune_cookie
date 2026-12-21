@@ -62,10 +62,24 @@ export async function callWithRetry<T>(
  */
 export async function streamMessage(
   client: Anthropic,
-  params: { model: string; max_tokens: number; messages: MessageParam[] },
+  params: {
+    model: string;
+    max_tokens: number;
+    messages: MessageParam[];
+    output_config?: Anthropic.OutputConfig;
+  },
 ): Promise<Anthropic.Message> {
   const response = await client.messages.stream(params);
   return response.finalMessage();
+}
+
+/**
+ * Returns the text of a response. Models that think put a thinking block
+ * first, so the text block must be found by type, not by position.
+ */
+export function getResponseText(response: Anthropic.Message): string {
+  const block = response.content.find((b) => b.type === "text");
+  return block?.type === "text" ? block.text : "";
 }
 
 // ---------------------------------------------------------------------------

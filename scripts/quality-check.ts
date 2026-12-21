@@ -17,7 +17,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { callWithRetry, extractJson, log } from "./lib/utils";
+import { callWithRetry, extractJson, log, getResponseText } from "./lib/utils";
 import { ARCHETYPES } from "./lib/archetypes";
 
 const BLOG_DIR = path.join(process.cwd(), "src/content/blog");
@@ -142,8 +142,9 @@ async function main() {
     try {
       const reviewResponse = await callWithRetry(() =>
         client.messages.create({
-          model: "claude-sonnet-4-5-20250929",
-          max_tokens: 300,
+          model: "claude-sonnet-5-6",
+          max_tokens: 4096,
+          output_config: { effort: "low" },
           messages: [
             {
               role: "user",
@@ -173,10 +174,7 @@ ${content}`,
         }),
       );
 
-      const reviewText =
-        reviewResponse.content[0].type === "text"
-          ? reviewResponse.content[0].text
-          : "";
+      const reviewText = getResponseText(reviewResponse);
       const reviewObj = extractJson(reviewText, "object") as {
         score: unknown;
         feedback: unknown;
