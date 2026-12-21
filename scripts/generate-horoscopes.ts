@@ -15,7 +15,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import fs from "fs";
 import path from "path";
-import { callWithRetry, extractJson, requireEnv, ensureFileExists, log, streamMessage } from "./lib/utils";
+import { callWithRetry, extractJson, requireEnv, ensureFileExists, log, streamMessage, getResponseText } from "./lib/utils";
 import { ZODIAC_SIGNS } from "./lib/types";
 
 const DATA_FILE = path.join(process.cwd(), "src/data/horoscopes.json");
@@ -80,8 +80,9 @@ async function generateDaily(client: Anthropic): Promise<Record<string, unknown>
 
   const response = await callWithRetry(() =>
     streamMessage(client, {
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 4000,
+      model: "claude-sonnet-5-6",
+      max_tokens: 16000,
+      output_config: { effort: "low" },
       messages: [{
         role: "user",
         content: `You are writing daily horoscopes for fortunecrack.com. Generate today's horoscope for all 12 zodiac signs.
@@ -121,7 +122,7 @@ Return ONLY JSON. No markdown fences.`,
     }),
   );
 
-  const text = response.content[0].type === "text" ? response.content[0].text : "";
+  const text = getResponseText(response);
   return extractJson(text, "object") as Record<string, unknown>;
 }
 
@@ -130,8 +131,9 @@ async function generateWeekly(client: Anthropic): Promise<Record<string, unknown
 
   const response = await callWithRetry(() =>
     streamMessage(client, {
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 6000,
+      model: "claude-sonnet-5-6",
+      max_tokens: 16000,
+      output_config: { effort: "low" },
       messages: [{
         role: "user",
         content: `Writing weekly horoscopes for fortunecrack.com. Week of: ${getWeekStart()}. Season: ${getSeasonContext()}.
@@ -153,7 +155,7 @@ Return ONLY JSON. No markdown fences.`,
     }),
   );
 
-  const text = response.content[0].type === "text" ? response.content[0].text : "";
+  const text = getResponseText(response);
   return extractJson(text, "object") as Record<string, unknown>;
 }
 
@@ -165,8 +167,9 @@ async function generateMonthly(client: Anthropic): Promise<Record<string, unknow
 
   const response = await callWithRetry(() =>
     streamMessage(client, {
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 8000,
+      model: "claude-sonnet-5-6",
+      max_tokens: 16000,
+      output_config: { effort: "low" },
       messages: [{
         role: "user",
         content: `Writing monthly horoscopes for fortunecrack.com for ${monthName}. Season: ${getSeasonContext()}.
@@ -189,7 +192,7 @@ Return ONLY JSON. No markdown fences.`,
     }),
   );
 
-  const text = response.content[0].type === "text" ? response.content[0].text : "";
+  const text = getResponseText(response);
   return extractJson(text, "object") as Record<string, unknown>;
 }
 

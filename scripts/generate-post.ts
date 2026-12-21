@@ -20,14 +20,14 @@ import Anthropic from "@anthropic-ai/sdk";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { callWithRetry, extractJson, log, streamMessage } from "./lib/utils";
+import { callWithRetry, extractJson, log, streamMessage, getResponseText } from "./lib/utils";
 import { ARCHETYPES } from "./lib/archetypes";
 
 const BLOG_DIR = path.join(process.cwd(), "src/content/blog");
 const SLUG_FILE = path.join(process.cwd(), ".generated-slug");
 
-const TOPIC_MODEL = "claude-sonnet-4-5-20250929";
-const RESEARCH_MODEL = "claude-sonnet-4-5-20250929";
+const TOPIC_MODEL = "claude-sonnet-5-6";
+const RESEARCH_MODEL = "claude-sonnet-5-6";
 const WRITING_MODEL = "claude-opus-4-7";
 
 interface TopicResult {
@@ -115,7 +115,8 @@ async function main() {
   const topicResponse = await callWithRetry(() =>
     client.messages.create({
       model: TOPIC_MODEL,
-      max_tokens: 500,
+      max_tokens: 4096,
+      output_config: { effort: "low" },
       messages: [
         {
           role: "user",
@@ -144,10 +145,7 @@ Requirements:
     }),
   );
 
-  const topicText =
-    topicResponse.content[0].type === "text"
-      ? topicResponse.content[0].text
-      : "";
+  const topicText = getResponseText(topicResponse);
   const topicObj = extractJson(topicText, "object");
   let finalTopic = validateTopic(topicObj);
 
@@ -162,7 +160,8 @@ Requirements:
       const retryResponse = await callWithRetry(() =>
         client.messages.create({
           model: TOPIC_MODEL,
-          max_tokens: 500,
+          max_tokens: 4096,
+          output_config: { effort: "low" },
           messages: [
             {
               role: "user",
@@ -193,10 +192,7 @@ Requirements:
         }),
       );
 
-      const retryText =
-        retryResponse.content[0].type === "text"
-          ? retryResponse.content[0].text
-          : "";
+      const retryText = getResponseText(retryResponse);
 
       try {
         const retryObj = extractJson(retryText, "object");
@@ -229,7 +225,8 @@ Requirements:
     const researchResponse = await callWithRetry(() =>
       client.messages.create({
         model: RESEARCH_MODEL,
-        max_tokens: 2000,
+        max_tokens: 8000,
+        output_config: { effort: "low" },
         messages: [
           {
             role: "user",
@@ -244,10 +241,7 @@ Gather 8-12 specific, concrete facts with named sources for this topic. Remember
       }),
     );
 
-    const researchText =
-      researchResponse.content[0].type === "text"
-        ? researchResponse.content[0].text
-        : "";
+    const researchText = getResponseText(researchResponse);
     const researchObj = extractJson(researchText, "object");
     const research = validateResearch(researchObj);
     researchContext = formatResearchContext(research);
@@ -317,10 +311,7 @@ FORMAT REQUIREMENTS:
     process.exit(1);
   }
 
-  const content =
-    postResponse.content[0].type === "text"
-      ? postResponse.content[0].text
-      : "";
+  const content = getResponseText(postResponse);
 
   if (!content.trim()) {
     log.error("API returned empty content");

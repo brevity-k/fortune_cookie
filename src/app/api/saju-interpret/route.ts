@@ -47,8 +47,9 @@ export async function POST(req: NextRequest) {
     const chartSummary = JSON.stringify({ fourPillars, fiveElements, birthInfo }, null, 2);
 
     const message = await client.messages.create({
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 1024,
+      model: "claude-sonnet-5-6",
+      max_tokens: 4096,
+      output_config: { effort: "low" },
       system: `You are interpreting a Korean 사주 (Four Pillars of Destiny) chart. The user's chart data is provided as JSON. Write a warm, accessible interpretation covering these sections:
 1. **Overall Fortune** — general life energy reading
 2. **Career Outlook** — work and professional tendencies
