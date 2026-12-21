@@ -1,114 +1,114 @@
 {
   "daily": {
-    "date": "2026-11-30",
+    "date": "2026-12-21",
     "horoscopes": {
       "aries": {
-        "text": "That project you've been pushing forward hits a natural pause today, and honestly, you need it. Use this Monday to reassess rather than charge ahead—sometimes the best action is strategic stillness. Call someone whose opinion you trust but rarely ask for.",
+        "text": "What would you attempt if you stopped rushing the timeline? With Saturn moving forward again in your sign, slow effort finally starts to show. Pick one goal for winter, write down the first three steps, and leave the other twelve ideas in the drawer for now.",
         "love": 3,
-        "career": 2,
-        "health": 4,
+        "career": 4,
+        "health": 3,
         "luckyNumber": 17,
         "luckyColor": "crimson",
-        "mood": "reflective"
+        "mood": "determined"
       },
       "taurus": {
-        "text": "You're craving comfort, but the day asks for a bit of flexibility instead. Something small shifts at work or home, and your ability to adapt without digging your heels in makes all the difference. That recipe you've been meaning to try? Tonight's the night.",
+        "text": "Cozy is calling, and you should absolutely answer. The Moon is in your sign, so trust what your body is asking for, whether that's a real lunch, an early night, or ten quiet minutes before anyone needs you.",
         "love": 4,
         "career": 3,
-        "health": 3,
-        "luckyNumber": 42,
+        "health": 5,
+        "luckyNumber": 6,
         "luckyColor": "emerald",
         "mood": "grounded"
       },
       "gemini": {
-        "text": "Have you noticed how conversations keep circling back to the same theme lately? Pay attention—there's a message trying to land. Mercury's influence sharpens your words today, so write that email or have that talk you've been rehearsing in your head.",
+        "text": "Someone close may say something today that changes how you see an old disagreement. With Mercury, your ruler, across the zodiac in blunt Sagittarius, the delivery might lack polish. Listen all the way through before you draft your comeback. There's a peace offering in there, even if it's badly wrapped.",
         "love": 3,
-        "career": 4,
-        "health": 3,
-        "luckyNumber": 8,
-        "luckyColor": "electric blue",
+        "career": 3,
+        "health": 4,
+        "luckyNumber": 53,
+        "luckyColor": "amber",
         "mood": "curious"
       },
       "cancer": {
-        "text": "Your intuition is particularly loud today, almost drowning out logic. Trust that inner voice when it comes to personal matters, but don't make financial decisions based on feelings alone. Take the longer route home if you can—the extra ten minutes will settle something in your chest.",
-        "love": 4,
-        "career": 3,
-        "health": 4,
-        "luckyNumber": 29,
-        "luckyColor": "seafoam",
+        "text": "Call that person back. You've been waiting for the perfect mood, but a slightly tired, honest hello will do just fine. With a full Moon in your sign only days away, feelings are already running close to the surface, so be as gentle with yourself as you are with everyone else.",
+        "love": 5,
+        "career": 2,
+        "health": 3,
+        "luckyNumber": 22,
+        "luckyColor": "silver",
         "mood": "intuitive"
       },
       "leo": {
-        "text": "Someone's going to need your warmth today, and you'll know exactly when to show up. Your natural confidence helps others find their own footing right now. Just remember that supporting someone doesn't mean solving everything for them.",
+        "text": "Jupiter is retracing its steps through your sign, which makes this a lovely moment to revisit a dream you shelved too quickly. You don't need an audience yet. Sketch it out, sleep on it, and let it be yours for a little while.",
         "love": 4,
         "career": 4,
         "health": 3,
-        "luckyNumber": 55,
+        "luckyNumber": 81,
         "luckyColor": "gold",
-        "mood": "confident"
+        "mood": "inspired"
       },
       "virgo": {
-        "text": "The details matter, but you're getting lost in them. Step back and look at the whole picture before you reorganize everything again. Your health needs attention—not dramatic changes, just consistent small choices that you keep postponing.",
+        "text": "You've got drive to spare with Mars in your sign, and the temptation is to fix everything before dinner. Choose the one task that's been nagging at you most and finish it properly. Then stretch your shoulders. Seriously, they've been up by your ears all week.",
         "love": 2,
-        "career": 3,
-        "health": 2,
-        "luckyNumber": 63,
-        "luckyColor": "charcoal",
+        "career": 5,
+        "health": 3,
+        "luckyNumber": 34,
+        "luckyColor": "navy",
         "mood": "focused"
       },
       "libra": {
-        "text": "A relationship dynamic that's felt slightly off-balance starts to even out, but only if you speak up about what you actually need. Venus reminds you that harmony isn't the same as silence. Something beautiful catches your eye today—let yourself appreciate it without immediately thinking about what it costs.",
-        "love": 5,
+        "text": "Here's a small truth: keeping everyone comfortable isn't the same as keeping the peace. If a holiday plan doesn't work for you, say so kindly and early. You'll enjoy the gathering far more without quiet resentment riding along.",
+        "love": 3,
         "career": 3,
         "health": 4,
-        "luckyNumber": 11,
+        "luckyNumber": 45,
         "luckyColor": "lavender",
         "mood": "harmonious"
       },
       "scorpio": {
-        "text": "You're seeing through someone's facade today, and while you're not wrong, ask yourself if exposing it serves any real purpose. Channel that intensity into something creative or physical instead. The transformation you're after won't come from external confrontation right now.",
+        "text": "Notice who makes you feel like you can exhale. Venus in your sign adds extra pull to your presence, but the real win today is letting one trusted person see past the cool exterior. Share the thing you've been turning over at 2 a.m.",
+        "love": 5,
+        "career": 3,
+        "health": 2,
+        "luckyNumber": 9,
+        "luckyColor": "maroon",
+        "mood": "passionate"
+      },
+      "sagittarius": {
+        "text": "Why not take the longer route home? Your mind is busy and bright with Mercury in your sign, and a change of scenery could shake loose the answer you've been chasing. Jot it down before it wanders off.",
         "love": 3,
         "career": 4,
         "health": 5,
-        "luckyNumber": 76,
-        "luckyColor": "maroon",
-        "mood": "intense"
-      },
-      "sagittarius": {
-        "text": "Your optimism is contagious today, spreading to everyone around you. A spontaneous conversation opens a door you didn't know existed. Don't overpromise in your enthusiasm—you mean well, but your calendar is already full.",
-        "love": 4,
-        "career": 5,
-        "health": 3,
-        "luckyNumber": 23,
-        "luckyColor": "orange",
-        "mood": "optimistic"
+        "luckyNumber": 68,
+        "luckyColor": "teal",
+        "mood": "adventurous"
       },
       "capricorn": {
-        "text": "That goal you set weeks ago needs revising, and that's not failure—it's maturity. Saturn's lessons aren't always about discipline; sometimes they're about knowing when the original plan no longer fits. Take your lunch break away from your desk.",
-        "love": 3,
-        "career": 4,
-        "health": 3,
-        "luckyNumber": 94,
-        "luckyColor": "navy",
-        "mood": "determined"
-      },
-      "aquarius": {
-        "text": "Your mind is three steps ahead of everyone else's, which is both your gift and your frustration today. Slow down just enough to bring others along with your vision. That unconventional solution you're considering? It's exactly what the situation needs.",
-        "love": 2,
+        "text": "Happy solstice, and welcome to your season! As the Sun moves into your sign, give yourself the kind of planning session you'd happily run for someone else. What deserves your energy next year? What can you finally put down? Ambition works better when it leaves room for rest.",
+        "love": 4,
         "career": 5,
         "health": 4,
-        "luckyNumber": 38,
-        "luckyColor": "teal",
+        "luckyNumber": 10,
+        "luckyColor": "charcoal",
+        "mood": "ambitious"
+      },
+      "aquarius": {
+        "text": "That odd little idea you keep dismissing deserves a second look. Tinker with it privately today, without worrying whether it's practical yet. The quiet weeks before your birthday are good for experiments, and a friend with a very different brain could help you spot the missing piece.",
+        "love": 2,
+        "career": 4,
+        "health": 3,
+        "luckyNumber": 77,
+        "luckyColor": "electric blue",
         "mood": "innovative"
       },
       "pisces": {
-        "text": "You're absorbing everyone's energy like a sponge today, so create boundaries before you're completely drained. Something from your dreams last night is worth remembering—there's a answer hidden in the symbolism. Art or music will restore what people-time depletes.",
+        "text": "The longest night of the year suits you beautifully. Light a candle, put your phone in another room, and let your thoughts drift without demanding anything useful from them. You've weathered more this year than you give yourself credit for.",
         "love": 4,
         "career": 2,
-        "health": 2,
-        "luckyNumber": 7,
-        "luckyColor": "indigo",
-        "mood": "intuitive"
+        "health": 4,
+        "luckyNumber": 29,
+        "luckyColor": "seafoam",
+        "mood": "reflective"
       }
     }
   },
