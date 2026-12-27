@@ -1,46 +1,46 @@
 {
   "daily": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "horoscopes": {
       "aries": {
-        "text": "What would you start if you didn't have to finish it by Friday? Saturn in your sign has been asking for patience, and today rewards a rough sketch over a grand launch. Jot down three goals for the new year, then cross out one. The two left will thank you.",
-        "love": 4,
-        "career": 3,
-        "health": 4,
+        "text": "What would you build if you stopped racing yourself? Saturn is moving forward in your sign again, and slow, steady effort finally has somewhere to go. Pick one goal for the new year, write down the first boring step, and do it before dinner.",
+        "love": 3,
+        "career": 4,
+        "health": 3,
         "luckyNumber": 17,
         "luckyColor": "crimson",
-        "mood": "ambitious"
+        "mood": "determined"
       },
       "taurus": {
-        "text": "Stay in the soft clothes a little longer. With your ruler Venus deep in Scorpio, someone close may want a more honest conversation than you'd planned on. You don't need a perfect answer, just a real one.",
+        "text": "Someone close may be saying less than they mean. With your ruler Venus deep in Scorpio, ask a gentle second question and then actually wait for the answer. A slow meal together could do more than any grand gesture.",
         "love": 5,
-        "career": 2,
-        "health": 3,
+        "career": 3,
+        "health": 4,
         "luckyNumber": 6,
         "luckyColor": "emerald",
         "mood": "grounded"
       },
       "gemini": {
-        "text": "Your group chat is probably buzzing, but the message that matters is the quieter one you haven't answered. Call that person back. Mercury has just moved into Capricorn, nudging you toward fewer words with more weight behind them. It's also a smart day to check shared bills or that gift receipt before the return window closes.",
+        "text": "Your brain has about forty tabs open. Close a few. Mercury, your ruler, has just settled into serious Capricorn, so it's a good Sunday for sorting shared bills, old paperwork, or that awkward money chat you keep rescheduling. You'll feel lighter afterward, promise.",
         "love": 3,
         "career": 4,
-        "health": 3,
+        "health": 2,
         "luckyNumber": 53,
-        "luckyColor": "electric blue",
+        "luckyColor": "amber",
         "mood": "curious"
       },
       "cancer": {
-        "text": "Still feeling a bit wrung out from the full moon in your sign? That's allowed. Eat the leftovers, ignore the clutter for an hour, and notice what you're relieved to be done with.",
+        "text": "Still a bit tender after the full moon in your sign? That's fair. Make soup, put your phone in another room, and let yourself be unavailable for an afternoon.",
         "love": 4,
         "career": 2,
-        "health": 2,
+        "health": 3,
         "luckyNumber": 22,
         "luckyColor": "seafoam",
         "mood": "reflective"
       },
       "leo": {
-        "text": "The Moon is in your sign, and you've got a little extra glow to spend. Use it on someone who's had a rough week. With Jupiter retrograde in Leo too, it's worth asking whether that big plan still excites you or just sounds impressive. Trust your first, unpolished answer.",
-        "love": 5,
+        "text": "The Moon is in your sign, and people will notice you even in your rattiest sweater. Use that warmth on someone who's had a rough December. With Jupiter retrograde in Leo too, it's also worth asking which of your big plans still excites you when nobody's clapping.",
+        "love": 4,
         "career": 3,
         "health": 4,
         "luckyNumber": 1,
@@ -48,144 +48,144 @@
         "mood": "confident"
       },
       "virgo": {
-        "text": "You've got Mars in your sign, so sitting still may feel almost impossible. Go ahead and clear that drawer, but set a timer. Otherwise you'll be reorganizing the entire garage at midnight while your shoulders file a formal complaint.",
-        "love": 2,
-        "career": 4,
+        "text": "You've got Mars in your sign, so the urge to reorganize the entire house is real. Start with one drawer. Save some of that drive for your body, too: stretch, drink water, and go to bed before you \"just finish one more thing.\"",
+        "love": 3,
+        "career": 5,
         "health": 3,
-        "luckyNumber": 44,
+        "luckyNumber": 38,
         "luckyColor": "navy",
         "mood": "focused"
       },
       "libra": {
-        "text": "Not every disagreement needs you as referee. Let the relatives sort out the board game rules themselves and take the longer route home, or just a slow loop around the block. A money question you've been dodging looks much smaller once you write down the actual numbers.",
-        "love": 3,
+        "text": "Call that person back. The conversation will probably be kinder than the one you've been rehearsing in your head, and home could feel much calmer once it's done.",
+        "love": 4,
         "career": 3,
-        "health": 5,
-        "luckyNumber": 68,
+        "health": 4,
+        "luckyNumber": 64,
         "luckyColor": "lavender",
         "mood": "harmonious"
       },
       "scorpio": {
-        "text": "Venus is still in your sign, and people are noticing you even in your oldest sweater. Enjoy it. If an old flame or friend resurfaces, get curious about why now before you decide what it means.",
+        "text": "Venus in your sign gives you a quiet magnetism right now, no effort required. The braver move is to say what you want out loud instead of testing whether someone can guess. Try it once today, even in a small way.",
         "love": 5,
         "career": 3,
         "health": 3,
         "luckyNumber": 88,
         "luckyColor": "maroon",
-        "mood": "intense"
+        "mood": "passionate"
       },
       "sagittarius": {
-        "text": "Here's a tip from one friend to another: check your bank balance before booking that trip. The wanderlust is real and worth honoring, especially with your ruler Jupiter inviting you to revisit places and ideas you once loved. Could a day trip scratch the itch for now?",
-        "love": 4,
+        "text": "Take the longer route home. A wrong turn, a new coffee spot, or a chat with a stranger could hand you an idea worth keeping for January. Just check your bank balance before booking anything with a departure gate.",
+        "love": 3,
         "career": 2,
-        "health": 4,
-        "luckyNumber": 31,
-        "luckyColor": "orange",
+        "health": 5,
+        "luckyNumber": 41,
+        "luckyColor": "purple",
         "mood": "adventurous"
       },
       "capricorn": {
-        "text": "It's your season, and Mercury has arrived to help you say what you actually want. Put it in writing. A short, clear plan made today could carry you well into spring. Just leave one evening this week gloriously unscheduled, because resilience needs rest as much as grit.",
-        "love": 3,
+        "text": "Happy birthday season. With the Sun and now Mercury in your sign, your thinking is unusually clear, so sketch out next year while the house is quiet. Leave one weekend a month completely blank. Future you will be grateful, and so will the people who miss you.",
+        "love": 2,
         "career": 5,
         "health": 4,
         "luckyNumber": 10,
         "luckyColor": "charcoal",
-        "mood": "determined"
+        "mood": "ambitious"
       },
       "aquarius": {
-        "text": "That odd idea you had in the shower? Don't dismiss it. Uranus, your ruler, is retracing its steps through Gemini, so an abandoned creative project may deserve a second look. Tell one trusted person about it and see what they ask.",
+        "text": "Here's a thought: the weird idea might be the good one. Jot it down before you talk yourself out of it, then run it past a friend who'll be honest. If they push back, listen for what's useful instead of defending every detail.",
         "love": 3,
         "career": 4,
         "health": 2,
         "luckyNumber": 77,
-        "luckyColor": "teal",
+        "luckyColor": "electric blue",
         "mood": "innovative"
       },
       "pisces": {
-        "text": "Your instincts are unusually chatty today. Before the noise picks up, give yourself ten quiet minutes with a warm mug and no screen. The answer you've been circling may simply wander in.",
+        "text": "Notice what keeps drifting back into your mind today. It's probably trying to tell you something, so give it ten quiet minutes and a notebook. Then get some fresh air, even if it's freezing.",
         "love": 4,
         "career": 3,
-        "health": 5,
-        "luckyNumber": 39,
-        "luckyColor": "purple",
+        "health": 3,
+        "luckyNumber": 29,
+        "luckyColor": "teal",
         "mood": "intuitive"
       }
     }
   },
   "weekly": {
-    "weekOf": "2026-12-20",
+    "weekOf": "2026-12-27",
     "horoscopes": {
       "aries": {
-        "overview": "Your usual instinct is to charge ahead, but the week of the solstice rewards a slower start. Take an hour to look back at what you pushed through this year, because some of those wins deserve more credit than you gave them. The next goal will still be there on Monday.",
-        "love": "Holiday plans can turn small differences into quick sparks. Before you answer that comment, ask what the other person actually meant.",
-        "career": "A big idea for the new year is taking shape, and it's a good one. Sketch the first three steps now so enthusiasm has something sturdy to land on.",
-        "advice": "Let patience be your bold move this week."
+        "overview": "The year is winding down, and you're probably already itching to sprint into the next one. Give yourself a few quiet days first, because the plan you sketch after a proper rest will be far sturdier than the one you'd scribble today.",
+        "love": "Slow is good this week. Ask someone close what they're hoping for in the new year, then resist the urge to jump in with solutions.",
+        "career": "Before chasing a fresh goal, look at what you actually finished in 2026. There's likely a win you rushed past, and it deserves a place on your résumé or in your next conversation with your boss. It may also show you where to aim.",
+        "advice": "Choose one ambition for January instead of five. Your fire burns brighter with a single log to work on."
       },
       "taurus": {
-        "overview": "Comfort is calling, and you're right to answer. Between the blankets and the leftovers, you may find the quiet you need to decide what you want more of in 2027.",
-        "love": "You show affection through the things you do, like saving someone the good chair or remembering how they take their coffee. This week, say some of it out loud too. If you're single, a familiar face could be more interesting than you assumed.",
-        "career": "Year-end loose ends favor your steady pace. Close out one lingering task before the break, and you'll rest far better for it.",
-        "advice": "Enjoy the treat, and check the budget before buying the second one."
+        "overview": "Comfort is calling, and honestly, you should answer. Somewhere between the leftovers and the long naps, you may notice which parts of your routine still feel good and which ones you've simply outgrown.",
+        "love": "Small gestures carry real weight now. Make the soup, warm up the car, or send the text that says you remembered.",
+        "career": "A money or workload question is worth a calm, unhurried look before January arrives. Pull up the numbers. Knowing where you stand will feel much better than guessing.",
+        "advice": "Keep what nourishes you and loosen your grip on what's merely familiar."
       },
       "gemini": {
-        "overview": "Your mind has about forty tabs open, which is festive but tiring. Pick the three that matter and give yourself permission to close the rest until January. You'll be surprised how much clearer your plans look.",
-        "love": "A long, unhurried conversation could tell you more than weeks of quick texts. Ask a follow-up question, then let the pause sit.",
-        "career": "Messages can easily get lost in the holiday shuffle. Confirm dates and details in writing, especially anything due in early January. It's a two-minute job that may spare you a messy morning.",
-        "advice": "Write the idea down before chasing the next one."
+        "overview": "Your mind has about forty tabs open, doesn't it? This is a lovely week to close a few, jot the good ideas somewhere safe, and let the rest drift off without guilt.",
+        "love": "A playful chat could turn surprisingly honest. Stay with it, even if your first instinct is to crack a joke and change the subject. Being heard might be exactly what you both need.",
+        "career": "Clear out the inbox and reply to that message you've been circling. You'll start the new year feeling pounds lighter.",
+        "advice": "Write it down before you talk it out. You may discover you already know what you think."
       },
       "cancer": {
-        "overview": "With a full moon in your sign just before Christmas, feelings may run closer to the surface than usual. That tenderness is useful information about what you need, so listen to it.",
-        "love": "You're often the one making sure everyone else is fed, warm and included. Let someone do that for you this week, even if they load the dishwasher all wrong.",
-        "career": "Work may feel far away, and that's fine. If something does need attention, handle it in one focused sitting and then shut the laptop. Your best planning will happen after you've rested.",
-        "advice": "A gentle no can protect a joyful yes."
+        "overview": "Year's end tends to stir up memories, and you feel them more than most. Let yourself be sentimental, then notice how much you've weathered and how capable you've become along the way.",
+        "love": "You're wonderful at sensing what others need. This week, say what you need too, plainly and without apologizing for it.",
+        "career": "Protecting your energy counts as planning. Decide now which commitment you'll decline or renegotiate in January.",
+        "advice": "Look back with kindness, but don't set up camp there."
       },
       "leo": {
-        "overview": "You light up a room, but even the brightest host needs to recharge. Carve out a slow morning and think about which parts of this year made you proud when nobody was watching.",
-        "love": "Grand gestures are fun, yet the sweetest moment may be a very small one. Put the phone down and give someone your full attention.",
-        "career": "Recognition you've been hoping for might be slow to arrive during the holiday lull. Keep a running list of your accomplishments, which will come in handy at your next review. In the meantime, thank a colleague who made you look good.",
-        "advice": "Share the spotlight and watch the warmth come back to you."
+        "overview": "Not every good week needs an audience. A quieter stretch gives you room to ask what would make you proud next year, whether or not anyone applauds.",
+        "love": "Generosity comes naturally to you, and it lands best right now when it's personal. Skip the grand production. An afternoon of undivided attention will say far more.",
+        "career": "Think about who helped you shine this year and thank them by name. It's a gracious way to close things out, and it keeps good allies close.",
+        "advice": "Rest is part of the performance. Take your intermission."
       },
       "virgo": {
-        "overview": "Something on the holiday schedule will probably go sideways, and you're more equipped to handle it than you think. Resilience can look like laughing at the lopsided pie and serving it anyway.",
-        "love": "Your helpful suggestions come from a caring place, though they may not always sound that way. Lead with appreciation. It will open doors that a checklist can't.",
-        "career": "Planning is your happy place, and this is a lovely week to map out the first quarter. Leave some white space in that calendar for the things you can't predict.",
-        "advice": "Good enough is a perfectly respectable standard for the next seven days. Try it on."
+        "overview": "You may be tempted to turn the new year into a color-coded project. Go ahead and make your list, just leave some white space for surprises and for days when getting through is plenty.",
+        "love": "Someone would rather have your company than your corrections. Let the lopsided gift wrap and the late dinner slide.",
+        "career": "Your eye for detail is a real asset as you tidy up loose ends. Document one process or organize one messy folder, and future you will be grateful.",
+        "advice": "Done kindly beats done perfectly. That applies to how you treat yourself, too."
       },
       "libra": {
-        "overview": "Keeping everyone happy is a lot of work for one person. As the year winds down, ask yourself which traditions you love and which you're simply maintaining out of habit.",
-        "love": "An honest preference is more attractive than endless agreeing. Say which movie, which plan, which side of the family first. The people who care about you want to know.",
-        "career": "A decision you've been weighing could use a deadline. Give yourself until the new year, list what matters most, and trust what that list shows you.",
-        "advice": "Balance includes your needs too."
+        "overview": "Balance looks a little different in winter. If you've been saying yes to every gathering, a night in with a candle and no obligations could restore you more than you'd expect.",
+        "love": "There's a gentle opening to clear the air about something minor before it grows. Lead with what you appreciate. The harder part will go down much more easily after that.",
+        "career": "A decision you've been weighing doesn't need another round of polling. You've gathered enough opinions, so check in with your own.",
+        "advice": "Picture the choice already made and notice whether your shoulders relax."
       },
       "scorpio": {
-        "overview": "Winter suits you, since you've never been afraid to look beneath the surface. Use that depth to notice how much you've weathered this year and what it taught you.",
-        "love": "Trust grows through small disclosures. Offer one true thing about how you're doing, and see how gently it's received.",
-        "career": "You may spot a problem others have missed. Make notes, gather the facts and bring it up once people are back and able to listen. Timing will do half the persuading for you.",
-        "advice": "Release one old grudge, even if only a little. You'll travel lighter into January."
+        "overview": "Deep reflection is your home turf, and this week invites plenty of it. The useful question is what you're ready to stop carrying into another year.",
+        "love": "Trust grows through small reveals. Share one thing you'd usually keep tucked away, with someone who has earned it.",
+        "career": "Quiet research pays off now. Study the opportunity, learn how the pieces fit, and hold your announcement until you're ready. Patience gives you an edge.",
+        "advice": "Letting go can be a private ceremony. Write the grudge on paper and toss it."
       },
       "sagittarius": {
-        "overview": "Your imagination is already somewhere in next summer, probably holding a plane ticket. Dream freely, then pick one adventure and work out what it would really take.",
-        "love": "Your honesty is refreshing, but wrap it a little more carefully than your gifts this week. A kind delivery keeps the mood bright. Couples might enjoy planning something to look forward to together.",
-        "career": "Optimism is your gift, so just pair it with a calendar. Check what you've promised for January before saying yes to anything new.",
-        "advice": "Leave room in the suitcase, and in the schedule."
+        "overview": "Big horizons are tugging at you again. Dream freely, then pick one adventure and give it a date, a budget and a first step.",
+        "love": "Your optimism is contagious, especially for anyone feeling the winter blues. Invite them out for a brisk walk and something hot to drink.",
+        "career": "A course, a certification or a new skill could be worth exploring. Check the time commitment honestly before you sign up, since enthusiasm has a way of rounding down.",
+        "advice": "Promise a little less and deliver it fully."
       },
       "capricorn": {
-        "overview": "Happy season to you! The solstice brings the sun into your sign, making this a natural moment to set intentions that reflect who you are now, which may be different from who you were last January.",
-        "love": "Being dependable is romantic, and so is being playful. Say yes to the silly game or the late walk to see the lights.",
-        "career": "You're tempted to get a head start while everyone else is off. One short planning session is plenty. Ambition keeps better when it's rested.",
-        "advice": "Celebrate how far you've come before measuring how far is left."
+        "overview": "Happy birthday season! While others are still finding their slippers, you may be mapping out all of 2027, so remember to pencil in joy alongside the milestones.",
+        "love": "Letting someone take care of you isn't a sign you're slipping. Accept the help, the compliment or the second slice of cake.",
+        "career": "Your long-game instincts are sharp right now. Outline where you'd like to be by next December, then work backward to what January actually requires. Keep that first month realistic.",
+        "advice": "Celebrate how far you've climbed before scouting the next peak."
       },
       "aquarius": {
-        "overview": "A quieter stretch before your own season gives you space to think. Notice which ideas keep returning when the noise dies down, as those are worth your energy.",
-        "love": "You may want company and solitude in the same afternoon. Explain that to the people close to you, so stepping away doesn't read as pulling away. A quick \"back in an hour\" works wonders.",
-        "career": "An unconventional fix for an old frustration could pop up while you're doing something completely unrelated. Capture it, then test it in the new year.",
-        "advice": "Reach out to the friend you keep meaning to call."
+        "overview": "A little solitude could spark your most original thinking. Unplug for an evening and see what bubbles up when nobody else's opinions are in the room.",
+        "love": "Friendship is the doorway to closeness this week. Reach out to the person you've been meaning to call, even if it's been ages and you feel a bit awkward about it.",
+        "career": "That unconventional idea has promise. Test a small version before pitching the whole revolution.",
+        "advice": "Stay curious about your own feelings, not just the big ideas."
       },
       "pisces": {
-        "overview": "Your sensitivity soaks up the whole mood of a gathering, the cheer and the tension alike. Step outside for some cold air when you need to sort out which feelings are yours.",
-        "love": "Creativity beats expense this week. A handwritten note or a playlist made with someone in mind could mean a great deal.",
-        "career": "Daydreaming counts as groundwork if you catch what comes of it. Jot down your hopes for 2027, then choose one and give it a date. That's how a wish starts becoming a plan.",
-        "advice": "Protect your rest as kindly as you'd protect a friend's."
+        "overview": "Soft, slow days suit you beautifully. Pay attention to your daydreams and the notions that surface in the shower, since they may be telling you what you want more of in the year ahead.",
+        "love": "Compassion flows easily from you, but it needs a boundary or two. You can care deeply without absorbing everyone's mood.",
+        "career": "Give a creative goal some structure. Even twenty minutes, three times a week, can turn a wish into something you can hold. Start embarrassingly small if that helps.",
+        "advice": "Make a gentle plan and put it where you'll see it."
       }
     }
   },
