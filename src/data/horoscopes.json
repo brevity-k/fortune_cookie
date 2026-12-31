@@ -1,9 +1,9 @@
 {
   "daily": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "horoscopes": {
       "aries": {
-        "text": "What would you do differently if nobody expected you to have next year figured out? Saturn, now moving forward in your sign, rewards a plan you can actually stick to over a flashy one. Pick one goal, write down the first boring step, and give yourself credit for how much you've already weathered.",
+        "text": "What would you attempt next year if you didn't have to prove anything to anyone? Sit with that before the party noise starts. Saturn is moving forward in your sign again, and it favors one serious promise over ten shiny ones. Write yours somewhere you'll actually see it.",
         "love": 3,
         "career": 4,
         "health": 3,
@@ -12,80 +12,80 @@
         "mood": "determined"
       },
       "taurus": {
-        "text": "Someone close may want a deeper conversation than you planned on having. With Venus, your ruler, in intense Scorpio, small talk won't cut it. Put the kettle on and let them get to the real thing in their own time.",
-        "love": 5,
-        "career": 3,
+        "text": "Call that person back. With Venus, your ruler, lingering in your opposite sign, an honest ten-minute chat could clear up something that's been quietly bugging you both. You don't need a speech, just a warm \"hey, I've been thinking about you.\"",
+        "love": 4,
+        "career": 2,
         "health": 4,
         "luckyNumber": 6,
         "luckyColor": "emerald",
         "mood": "grounded"
       },
       "gemini": {
-        "text": "Your brain has about forty tabs open, so close a few. Answer the message you keep rereading, delete the draft you'll never send, and notice how much lighter the afternoon feels.",
+        "text": "Your brain has about forty tabs open today, and at least half can close. Jot down the ideas worth carrying into January and let the rest go without a funeral. Mercury changes signs any moment now, shifting the chatter from big dreams to real logistics.",
         "love": 3,
         "career": 4,
         "health": 2,
-        "luckyNumber": 52,
+        "luckyNumber": 53,
         "luckyColor": "electric blue",
         "mood": "curious"
       },
       "cancer": {
-        "text": "The last quarter Moon is nudging you to sort out what stays and what goes before the new year. Start small, maybe with that one drawer at home. You might find that letting go of an old receipt or an old grudge takes about the same deep breath. Be gentle with yourself either way.",
+        "text": "It's perfectly fine if you'd rather be in soft socks than sequins tonight. The Moon, your guide, is in Libra, nudging you to make home feel peaceful. Light a candle, text your favorite people, and give yourself credit for what you survived this year. Some of it was heavy, and you're still tender with others.",
         "love": 4,
         "career": 2,
         "health": 3,
-        "luckyNumber": 29,
+        "luckyNumber": 22,
         "luckyColor": "seafoam",
         "mood": "reflective"
       },
       "leo": {
-        "text": "You don't need an audience to have had a good year. Jupiter is retrograde in your sign, which makes this a lovely moment to take stock of how you've grown in quieter ways. Jot down three things you're proud of, including one you never told anyone about.",
-        "love": 4,
+        "text": "You've had plenty of big visions lately, and with Jupiter retrograde in your sign, some deserve a second draft. That's not a setback. Pick the one that still gives you butterflies, then toast to it like it's already underway.",
+        "love": 5,
         "career": 3,
-        "health": 5,
-        "luckyNumber": 81,
+        "health": 4,
+        "luckyNumber": 1,
         "luckyColor": "gold",
         "mood": "confident"
       },
       "virgo": {
-        "text": "Mars in your sign has you ready to fix absolutely everything by lunchtime. Channel that into one satisfying task, then stop. Rest counts as part of the plan, and yes, you can put it on the list.",
-        "love": 3,
-        "career": 5,
+        "text": "Easy there. Mars is in your sign and slowing down ahead of its January retrograde, so the urge to reorganize your entire life before midnight may be strong. Clean one drawer, send one overdue email, and call it a victory. Your shoulders will thank you.",
+        "love": 2,
+        "career": 4,
         "health": 3,
         "luckyNumber": 44,
         "luckyColor": "navy",
         "mood": "focused"
       },
       "libra": {
-        "text": "Notice where you've been saying \"whatever you want\" when you do have a preference. The Moon in your sign makes your own needs harder to ignore today. Choose the restaurant, name the date, ask for the quiet night in. The people who love you can handle an honest answer.",
+        "text": "With the Moon in your sign, you get to want things today. Say which party you'd prefer, or admit you'd skip them all. The people who matter can handle a clear answer, and you'll start the new year feeling lighter for giving one.",
         "love": 4,
         "career": 3,
-        "health": 4,
-        "luckyNumber": 23,
+        "health": 5,
+        "luckyNumber": 27,
         "luckyColor": "lavender",
         "mood": "harmonious"
       },
       "scorpio": {
-        "text": "Trust the hunch, but check the facts before you act on it. Venus in your sign gives you plenty of magnetism, and an old flame or friend may drift back into view. You get to decide whether that door opens.",
+        "text": "Venus in your sign makes you hard to ignore tonight. Use that magnetism on someone who's earned it, not on an old story that keeps asking for a sequel.",
         "love": 5,
-        "career": 4,
-        "health": 2,
-        "luckyNumber": 8,
+        "career": 3,
+        "health": 3,
+        "luckyNumber": 88,
         "luckyColor": "maroon",
-        "mood": "intense"
+        "mood": "passionate"
       },
       "sagittarius": {
-        "text": "Take the longer route home. A street you usually skip could shake loose an idea for a trip, a class or some other bright thing to look forward to in the colder months. Just peek at your bank balance before you book anything!",
+        "text": "Take the longer route home, or anywhere, really. A little fresh air and unfamiliar scenery could hand you the answer you've been overthinking. Jupiter's backward stroll suggests revisiting a trip, course, or creative plan you shelved. It might fit you better now than it did then.",
         "love": 3,
-        "career": 2,
-        "health": 5,
-        "luckyNumber": 67,
+        "career": 3,
+        "health": 4,
+        "luckyNumber": 39,
         "luckyColor": "orange",
         "mood": "adventurous"
       },
       "capricorn": {
-        "text": "Happy birthday season! With the Sun and Mercury both in your sign, your words carry extra weight, so it's a fine day to pitch the idea or set the boundary. Then let someone make a fuss over you. You're allowed to enjoy it without earning it first.",
-        "love": 2,
+        "text": "Happy birthday season! Before you draft a twelve-month master plan, list three things you pulled off this year, including the unglamorous ones. You're allowed to enjoy the view before climbing again. Then, sure, open the spreadsheet.",
+        "love": 3,
         "career": 5,
         "health": 4,
         "luckyNumber": 10,
@@ -93,20 +93,20 @@
         "mood": "ambitious"
       },
       "aquarius": {
-        "text": "That odd little idea you've been sitting on? Give it twenty minutes and a blank page. It doesn't have to be ready for anyone else yet.",
+        "text": "Ever notice your best ideas show up when you're supposed to be doing something else? Keep your notes app handy, because a clever fix for a stubborn problem may pop up mid-celebration. Share it with a friend who'll ask good questions.",
         "love": 2,
-        "career": 4,
+        "career": 5,
         "health": 3,
-        "luckyNumber": 91,
+        "luckyNumber": 71,
         "luckyColor": "teal",
         "mood": "innovative"
       },
       "pisces": {
-        "text": "Call that person back, even if you only have ten minutes. A warm, ordinary chat could do you both more good than you'd expect on a winter day. Afterward, carve out some quiet for yourself and see what your imagination brings up when nothing is competing for it.",
+        "text": "Trust the little tug that says to leave early, stay longer, or reach out. Your instincts are sharp right now. Drink some water between toasts, and keep a pen by the bed, since tonight's dreams may be worth remembering.",
         "love": 4,
-        "career": 3,
-        "health": 3,
-        "luckyNumber": 35,
+        "career": 2,
+        "health": 2,
+        "luckyNumber": 64,
         "luckyColor": "purple",
         "mood": "intuitive"
       }
