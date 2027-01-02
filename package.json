@@ -40,7 +40,7 @@
     "pixi.js": "^8.24.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "resend": "^6.51.0",
+    "resend": "^6.51.2",
     "stripe": "^22.6.2"
   },
   "devDependencies": {
@@ -53,7 +53,7 @@
     "eslint": "^9",
     "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "twitter-api-v2": "^1.31.0",
     "typescript": "^6",
     "vitest": "^5.1.2"
